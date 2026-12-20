@@ -13,6 +13,9 @@ I use GitHub to document my technical labs, projects, troubleshooting exercises,
 - CompTIA Security+
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 - Microsoft Certified: Azure Administrator Associate (AZ-104)
+- Microsoft Cybersecurity Architect Expert (SC-100)
+- Microsoft Security Operations Analyst Associate (SC-200)
+- Microsoft Cloud and AI Security Engineer Associate (SC-500)
 
 ### Connect With Me
 
